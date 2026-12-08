@@ -3,309 +3,289 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nandagopal J | Full Stack Developer</title>
-<meta name="description" content="Nandagopal J, full stack developer in Chennai building Angular, NestJS and PostgreSQL applications.">
+<title>Nandagopal J | Full Stack Developer, Chennai</title>
+<meta name="description" content="Nandagopal J is a full stack developer in Chennai building Angular, NestJS and PostgreSQL applications.">
+<meta property="og:title" content="Nandagopal J | Full Stack Developer">
+<meta property="og:description" content="Angular, NestJS and PostgreSQL applications, built end to end.">
+<meta property="og:type" content="website">
+<script>
+/* Hide buildable elements until the intro takes over. Skipped for reduced motion. Failsafe reveals the page if scripting fails. */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('building');setTimeout(function(){document.documentElement.classList.remove('building')},9000)}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#141414;--red:#E50914;--mut:#a3a3a3;--card:#232323}
+:root{--bg:#0a0a0a;--ink:#f3ede4;--mut:#9b958c;--line:#2a2826;--red:#e5322d}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:#fff;font-family:Inter,system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
-h1,h2,h3,.bebas{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.03em;font-weight:400}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
-:focus-visible{outline:3px solid #fff;outline-offset:3px}
-img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.building [data-build]{opacity:0}
+.wrap{padding:0 clamp(1.1rem,4vw,4rem)}
+.disp{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-/* ---------- Profile screen ---------- */
-#profiles{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .6s}
-#profiles.hide{opacity:0;pointer-events:none}
-#profiles h1{font-size:clamp(2rem,6vw,3.5rem);font-family:Inter;font-weight:500;letter-spacing:0}
-.plist{display:flex;gap:clamp(.8rem,3vw,2rem);flex-wrap:wrap;justify-content:center}
-.prof{width:clamp(96px,22vw,150px);text-align:center;color:var(--mut)}
-.prof span.av{display:grid;place-items:center;aspect-ratio:1;border-radius:6px;font:400 3rem 'Bebas Neue';color:#fff;border:3px solid transparent;transition:.2s}
-.prof:hover,.prof:focus-visible{color:#fff}
-.prof:hover .av,.prof:focus-visible .av{border-color:#fff;transform:scale(1.06)}
-.prof b{display:block;margin-top:.6rem;font-weight:500}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem clamp(1.1rem,4vw,4rem);border-bottom:1px solid var(--line)}
+nav b{font:400 1.25rem Anton,Impact,sans-serif;letter-spacing:.06em}
+nav ul{display:flex;gap:1.6rem;list-style:none;font-size:.92rem;color:var(--mut)}
+nav ul a:hover{color:var(--ink)}
 
-/* ---------- Nav ---------- */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:2rem;padding:1rem 4%;background:linear-gradient(#000c,transparent);transition:background .3s}
-nav.solid{background:#000}
-.logo{color:var(--red);font:400 1.9rem 'Bebas Neue';letter-spacing:.05em}
-nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.9rem}
-nav ul a{color:#e5e5e5}nav ul a:hover{color:var(--mut)}
-.hire{margin-left:auto;background:var(--red);padding:.45rem 1rem;border-radius:4px;font-weight:600;font-size:.85rem}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.5rem,4vw,4rem);align-items:end;padding-top:clamp(2rem,5vw,4.5rem);padding-bottom:3rem}
+h1{font-size:clamp(3.4rem,9.4vw,10rem);margin-bottom:1.6rem}
+h1 span{display:block;width:fit-content}
+h1 .r{color:var(--red)}
+.lead{max-width:34rem;font-size:clamp(1.05rem,1.5vw,1.25rem);color:#d8d1c6;margin-bottom:1.8rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;width:fit-content}
+.btn{padding:.8rem 1.5rem;border:1px solid var(--ink);border-radius:999px;font-weight:600;transition:.2s}
+.btn.p{background:var(--red);border-color:var(--red)}
+.btn:hover{background:var(--ink);color:#000;border-color:var(--ink)}
+.meta{margin-top:2rem;color:var(--mut);font-size:.9rem;width:fit-content}
+.portrait{position:relative;aspect-ratio:3/4;max-height:80vh;width:100%;justify-self:end;overflow:hidden;border-radius:4px;background:#1a0d06}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.portrait::after{content:"";position:absolute;inset:14px;border:1px solid #e5322d99;border-radius:2px;pointer-events:none}
 
-/* ---------- Hero ---------- */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:6rem 4% 4rem;overflow:hidden;background:#06161c}
-.hero img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 20%}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#06161c 28%,#06161c00 70%),linear-gradient(0deg,var(--bg) 0,transparent 25%)}
-.hero .txt{position:relative;z-index:2;max-width:560px}
-.hero .tag{color:var(--mut);font-size:.95rem;margin-bottom:.6rem}
-.hero .tag b{color:var(--red);font-weight:700}
-.hero h1{font-size:clamp(4rem,11vw,8.5rem);line-height:.9}
-.hero p{margin:1.2rem 0 1.6rem;font-size:clamp(1rem,1.6vw,1.2rem);text-shadow:0 2px 8px #000}
-.btns{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn{padding:.7rem 1.6rem;border-radius:4px;font-weight:700;font-size:1rem;display:inline-block;transition:.2s}
-.btn.w{background:#fff;color:#000}.btn.w:hover{background:#ffffffbb}
-.btn.g{background:#6d6d6eb3}.btn.g:hover{background:#6d6d6e66}
-
-/* ---------- Rows ---------- */
-section{padding:2rem 0 1rem}
-.row h2{font-size:1.8rem;padding:0 4%;margin-bottom:.6rem}
-.wrap{position:relative}
-.track{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x proximity;padding:.8rem 4% 1.6rem;scrollbar-width:none}
-.track::-webkit-scrollbar{display:none}
-.arrow{position:absolute;top:.8rem;bottom:1.6rem;width:4%;z-index:5;background:#141414cc;font-size:2rem;opacity:0;transition:.2s}
-.wrap:hover .arrow,.arrow:focus-visible{opacity:1}
-.arrow.l{left:0}.arrow.r{right:0}
-.card{flex:0 0 clamp(230px,24vw,320px);aspect-ratio:16/10;border-radius:6px;position:relative;overflow:hidden;scroll-snap-align:start;text-align:left;padding:1.1rem;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .25s,box-shadow .25s}
-.card:hover,.card:focus-visible{transform:scale(1.08);z-index:4;box-shadow:0 10px 30px #000}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000d,transparent 70%)}
-.card>*{position:relative;z-index:1}
-.card h3{font-size:1.7rem;line-height:1}
-.card small{color:#ddd;font-size:.78rem}
-.card .more{display:none;margin-top:.5rem;font-size:.8rem;font-weight:600}
-.card:hover .more,.card:focus-visible .more{display:block}
-.card .n{position:absolute;top:.7rem;left:1rem;z-index:1;font-size:.7rem;font-weight:700;background:var(--red);padding:.1rem .5rem;border-radius:3px}
-.bar{height:4px;background:#555;border-radius:2px;margin-top:.6rem;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--red)}
-
-/* Top 10 skills */
-.top{display:flex;align-items:flex-end;flex:0 0 clamp(190px,18vw,240px);scroll-snap-align:start}
-.top .num{font:400 11rem/0.8 'Bebas Neue';color:#141414;-webkit-text-stroke:4px #595959;margin-right:-1.2rem;z-index:1}
-.top .sk{flex:1;aspect-ratio:2/3;border-radius:6px;display:flex;align-items:flex-end;padding:.8rem;font:400 1.6rem/1 'Bebas Neue'}
-
-/* Story + certs */
-.story{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:0 4%}
-.story p{color:#d2d2d2;max-width:60ch}
-.facts{list-style:none;display:grid;gap:.5rem;color:#d2d2d2}
-.facts b{color:#fff}
-.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.6rem;padding:.8rem 4% 1rem;list-style:none}
-.certs li{background:var(--card);border-left:4px solid var(--red);padding:.8rem 1rem;border-radius:4px;font-size:.92rem}
+section{padding:clamp(3rem,7vw,6rem) 0 1rem}
+h2{font-size:clamp(2.4rem,6vw,5rem);margin-bottom:2rem}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem 3rem;padding:1.6rem 0;border-top:1px solid var(--line);transition:.25s}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj:hover{padding-left:1rem;border-top-color:var(--red)}
+.proj h3{font:400 clamp(1.7rem,3.6vw,3rem)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.proj p{color:#cfc8bd;max-width:44ch}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:.1rem .7rem;font-size:.8rem;color:var(--mut)}
+.exp{border-top:1px solid var(--line);padding:1.6rem 0;display:grid;grid-template-columns:1.1fr 1fr;gap:1rem 3rem}
+.exp h3{font:400 clamp(1.5rem,3vw,2.4rem)/1.05 Anton,Impact,sans-serif;text-transform:uppercase}
+.exp time{color:var(--red);font-weight:600;font-size:.9rem;display:block;margin-top:.4rem}
+.exp ul{color:#cfc8bd;padding-left:1.1rem;max-width:56ch}
+.certs{columns:2 280px;column-gap:3rem;list-style:none}
+.certs li{padding:.6rem 0;border-top:1px solid var(--line);break-inside:avoid;font-size:.95rem}
 .certs small{display:block;color:var(--mut)}
+.contact{padding-bottom:5rem}
+.contact h2{font-size:clamp(3rem,10vw,10rem)}
+.links{display:flex;flex-wrap:wrap;gap:.8rem}
+footer{border-top:1px solid var(--line);padding:1.4rem;color:var(--mut);font-size:.85rem;text-align:center}
 
-/* ---------- Modal ---------- */
-#modal{position:fixed;inset:0;z-index:90;background:#000b;display:none;align-items:center;justify-content:center;padding:1rem;overflow-y:auto}
-#modal.open{display:flex;animation:pop .25s}
-@keyframes pop{from{opacity:0;transform:scale(.94)}}
-.box{background:#181818;border-radius:8px;width:min(720px,100%);overflow:hidden;position:relative;margin:auto}
-.box .top2{height:220px;display:flex;align-items:flex-end;padding:1.5rem;position:relative}
-.box .top2::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#181818,transparent)}
-.box .top2 h2{font-size:3rem;line-height:1;position:relative;z-index:1}
-.box .body{padding:1rem 1.5rem 1.6rem}
-.box ul{margin:.8rem 0 1rem 1.2rem;color:#d2d2d2}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chips span{border:1px solid #555;border-radius:20px;padding:.1rem .7rem;font-size:.8rem;color:#ddd}
-.x{position:absolute;top:.8rem;right:.8rem;z-index:3;width:2.2rem;height:2.2rem;border-radius:50%;background:#181818;font-size:1.2rem}
-
-/* ---------- Footer ---------- */
-footer{padding:4rem 4% 3rem;margin-top:2rem;border-top:1px solid #333;text-align:center}
-footer h2{font-size:clamp(2.2rem,5vw,3.6rem)}
-footer p{color:var(--mut);margin:.4rem 0 1.4rem}
-.links{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;color:var(--mut);font-size:.9rem}
-.links a:hover{color:#fff;text-decoration:underline}
+/* Intro controls and overlay */
+#ctl{position:fixed;right:1rem;bottom:1rem;z-index:80;display:flex;align-items:center;gap:.4rem;background:#171513f2;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem 1rem;font-size:.8rem;color:var(--mut)}
+#ctl button{padding:.35rem .8rem;border-radius:999px;border:1px solid var(--line);color:var(--ink);font-size:.8rem}
+#ctl button:hover{background:var(--ink);color:#000}
+#ov{position:absolute;left:0;top:0;width:0;height:0;overflow:visible;pointer-events:none;z-index:70}
+.sel{position:absolute;left:0;top:0;border:2px solid;border-radius:6px;display:none}
+.cur{position:absolute;left:0;top:0;display:none;will-change:transform}
+.cur svg{display:block;width:20px;height:20px;filter:drop-shadow(0 1px 2px #000)}
+.cur i{position:absolute;left:14px;top:18px;font:600 .7rem/1 Inter,sans-serif;font-style:normal;color:#000;padding:.25rem .5rem;border-radius:4px;white-space:nowrap}
 
 @media(max-width:800px){
  nav ul{display:none}
- .hero img{width:100%;opacity:.55;object-position:50% 10%}
- .hero::before{background:linear-gradient(0deg,var(--bg) 8%,#06161c66 70%)}
- .hero{align-items:flex-end}
- .story{grid-template-columns:1fr}
- .arrow{display:none}
+ .hero,.proj,.exp{grid-template-columns:1fr}
+ .portrait{max-height:70vh;justify-self:stretch}
+ #ctl span{display:none}#ctl{padding-left:.4rem}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<p class="sr" id="simdesc">A short scripted animation assembles the top of this page with moving cursors. It is a visual simulation, not a live AI service. Use Skip to show the page immediately.</p>
 
-<!-- Who's watching? -->
-<div id="profiles" role="dialog" aria-label="Choose who is watching">
-  <h1>Who's watching?</h1>
-  <div class="plist">
-    <button class="prof" data-p="recruiter"><span class="av" style="background:#E50914">R</span><b>Recruiter</b></button>
-    <button class="prof" data-p="client"><span class="av" style="background:#0a7ea4">C</span><b>Client</b></button>
-    <button class="prof" data-p="collab"><span class="av" style="background:#7b3fbf">T</span><b>Collaborator</b></button>
-  </div>
-</div>
-
-<nav id="nav">
-  <a class="logo" href="#home">NANDAGOPAL</a>
-  <ul>
-    <li><a href="#home">Home</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li>
-  </ul>
-  <a class="hire" href="#contact">Hire me</a>
+<nav data-build="block">
+  <b>NANDAGOPAL J</b>
+  <ul><li><a href="#work">Work</a></li><li><a href="#college">College</a></li><li><a href="#experience">Experience</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
-<header class="hero" id="home">
-  <img src="photo.png" alt="Portrait of Nandagopal J in a black turtleneck under blue studio light">
-  <div class="txt">
-    <div class="tag"><b>N</b> FULL STACK SERIES</div>
-    <h1>Nandagopal J</h1>
-    <p id="pitch"></p>
-    <div class="btns">
-      <a class="btn w" href="#projects">&#9654; View projects</a>
-      <a class="btn g" href="#experience">More info</a>
+<header class="wrap hero" id="top">
+  <div>
+    <h1 class="disp" aria-label="Nandagopal J, full stack developer">
+      <span data-build="text">Nandagopal J</span>
+      <span class="r" data-build="text">Full stack</span>
+      <span data-build="text">Developer</span>
+    </h1>
+    <p class="lead" data-build="text">I build web applications end to end with Angular, NestJS and PostgreSQL, from REST APIs to the interface people actually use.</p>
+    <div class="cta" data-build="block">
+      <a class="btn p" href="mailto:vtu19087.soc.cse@gmail.com">Email me</a>
+      <a class="btn" href="#work">See my work</a>
     </div>
+    <p class="meta" data-build="text">Chennai, India. Full Stack Developer at Empzo Inc.</p>
+  </div>
+  <div class="portrait" data-build="img">
+    <img src="photo.jpg" width="900" height="1200" alt="Portrait of Nandagopal J in a black turtleneck under warm amber studio light" fetchpriority="high">
   </div>
 </header>
 
 <main>
-<section class="row" id="projects"><h2>Trending now</h2>
-  <div class="wrap"><button class="arrow l" aria-label="Scroll left">&#8249;</button><div class="track" id="r-proj"></div><button class="arrow r" aria-label="Scroll right">&#8250;</button></div>
+<section class="wrap" id="work">
+  <h2 class="disp">Selected work</h2>
+  <article class="proj"><div><h3>E-Commerce Web App</h3><div class="tags"><span>Angular</span><span>NestJS</span><span>PostgreSQL</span><span>TypeORM</span></div></div>
+    <p>A complete full stack e-commerce platform with user authentication, product management and order processing.</p></article>
+  <article class="proj"><div><h3>Task Management System</h3><div class="tags"><span>Angular</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span></div></div>
+    <p>A task tracking system with CRUD operations, task assignment, status tracking and user management.</p></article>
+  <article class="proj"><div><h3>Hospital Management System</h3><div class="tags"><span>Angular</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span></div></div>
+    <p>Manages patient records, appointments and hospital operations, with smoother data handling and workflow.</p></article>
+  <article class="proj"><div><h3>Enterprise apps at Contentrix</h3><div class="tags"><span>Angular</span><span>NestJS</span><span>REST APIs</span><span>Agile</span></div></div>
+    <p>Authentication, validation and business logic layers for enterprise applications, plus debugging and performance work.</p></article>
 </section>
 
-<section class="row" id="experience"><h2>Continue watching</h2>
-  <div class="wrap"><button class="arrow l" aria-label="Scroll left">&#8249;</button><div class="track" id="r-exp"></div><button class="arrow r" aria-label="Scroll right">&#8250;</button></div>
+<section class="wrap" id="college">
+  <h2 class="disp">College projects</h2>
+  <article class="proj"><div><h3>RFP Tender Assessment System</h3><div class="tags"><span>Machine Learning</span><span>AI</span><span>Data Analysis</span><span>eTendering</span></div></div>
+    <p>A Gen-AI system that evaluates RFP tenders for construction projects, making competitive bid analysis faster, more accurate and more transparent.</p></article>
+  <article class="proj"><div><h3>Voice-Controlled Home Automation</h3><div class="tags"><span>Arduino</span><span>Android</span><span>Bluetooth</span><span>Voice recognition</span></div></div>
+    <p>Control household appliances by voice from an Android app over Bluetooth, with secure authentication. Built for elderly and disabled users. <a href="https://youtu.be/0XqBng4USm8" target="_blank" rel="noopener" style="color:var(--red);text-decoration:underline">Watch the demo</a>.</p></article>
+  <article class="proj"><div><h3>ID Card Generation and Database Management</h3><div class="tags"><span>Database management</span><span>Community service project</span></div></div>
+    <p>A system that generates ID cards and manages the records behind them, so personal data is handled securely and cards are issued accurately.</p></article>
 </section>
 
-<section class="row" id="skills"><h2>Top 10 skills</h2>
-  <div class="wrap"><button class="arrow l" aria-label="Scroll left">&#8249;</button><div class="track" id="r-skill"></div><button class="arrow r" aria-label="Scroll right">&#8250;</button></div>
+<section class="wrap" id="experience">
+  <h2 class="disp">Experience</h2>
+  <article class="exp"><div><h3>Full Stack Developer<br>Empzo Inc.</h3><time>Present</time></div>
+    <ul><li>Build and maintain full stack web applications.</li></ul></article>
+  <article class="exp"><div><h3>Software Engineer Trainee<br>Contentrix</h3><time>2026</time></div>
+    <ul><li>Build and maintain full stack applications with Angular, NestJS and PostgreSQL.</li><li>Design and consume RESTful APIs.</li><li>Work in an agile team on design, development and testing.</li><li>Debug and optimise for faster load times and reliability.</li></ul></article>
+  <article class="exp"><div><h3>Full Stack Developer Intern<br>Marzelet Info Technology</h3><time>July to December 2024</time></div>
+    <ul><li>Built responsive interfaces with HTML, CSS, JavaScript and React.js.</li><li>Developed server side features with Java Servlets and JSP on Apache Tomcat.</li><li>Created and managed MySQL databases and SQL queries.</li><li>Integrated front end and back end, then tested and debugged.</li></ul></article>
 </section>
 
-<section class="row"><h2>Behind the scenes</h2>
-  <div class="story">
-    <p>I'm a full stack developer from Avadi, Chennai. I started with Java, JSP and Servlets during a six month internship, then moved to Angular, NestJS and PostgreSQL as a Software Engineer Trainee at Contentrix. I like turning business requirements into clear, working software, and I keep learning through certifications in cybersecurity, cloud and automation.</p>
-    <ul class="facts">
-      <li><b>Degree:</b> B.Tech Computer Science, Vel Tech, 2025, CGPA 8.38</li>
-      <li><b>Languages:</b> English, Tamil, Malayalam</li>
-      <li><b>Tools:</b> VSCode, Eclipse, Git, Cisco Packet Tracer</li>
-      <li><b>Virtual internships:</b> RPA (Blue Prism), Networking Cloud (Juniper), AI-ML (Google for Developers), Cybersecurity (Palo Alto Networks)</li>
-    </ul>
+<section class="wrap" id="credentials">
+  <h2 class="disp">Credentials</h2>
+  <article class="exp" style="margin-bottom:2rem"><div><h3>B.Tech Computer Science and Engineering</h3><time>May 2025, CGPA 8.38</time></div>
+    <p style="color:#cfc8bd">Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology, Chennai.</p></article>
+  <ul class="certs">
+    <li>Google Cybersecurity Certificate<small>Coursera</small></li>
+    <li>Fortinet Certified Fundamentals in Cybersecurity<small>Fortinet</small></li>
+    <li>Fortinet Certified Associate in Cybersecurity<small>Fortinet</small></li>
+    <li>AWS Academy Cloud Foundations<small>AWS Academy</small></li>
+    <li>Cisco Cybersecurity Essentials<small>Cisco Networking Academy</small></li>
+    <li>UiPath Automation Explorer Diploma<small>UiPath Academy</small></li>
+    <li>Mendix Rapid Developer Certification<small>Mendix</small></li>
+  </ul>
+
+  <h2 class="disp" style="margin-top:3rem">Virtual internships</h2>
+  <ul class="certs">
+    <li>Robotic Process Automation<small>Blue Prism University, AICTE, July to September 2022</small></li>
+    <li>Networking Cloud<small>Juniper Networks Cloud and Automation Academy, AICTE, September to November 2023</small></li>
+    <li>AI-ML<small>Google for Developers, India Edu Program, AICTE, January to March 2024</small></li>
+    <li>Cybersecurity<small>Palo Alto Networks, AICTE, April to June 2024</small></li>
+  </ul>
+
+  <h2 class="disp" style="margin-top:3rem">Achievements</h2>
+  <ul class="certs">
+    <li>National Cadet Corps, rank NC1<small>NCC</small></li>
+    <li>Techspire and CyberChallenge'24<small>Vel Tech</small></li>
+    <li>Sustainability hackathon<small>Vel Tech</small></li>
+    <li>Web hackathon<small>Vel Tech and E-Cell IIT Madras</small></li>
+  </ul>
+</section>
+
+<section class="wrap contact" id="contact">
+  <h2 class="disp">Let's build<br>something.</h2>
+  <div class="links">
+    <a class="btn p" href="mailto:vtu19087.soc.cse@gmail.com">vtu19087.soc.cse@gmail.com</a>
+    <a class="btn" href="https://wa.me/918939320942" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn" href="https://www.linkedin.com/in/nandagopal-j-360746282" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Akash1663" target="_blank" rel="noopener">GitHub</a>
   </div>
-</section>
-
-<section class="row"><h2>Awards and certifications</h2>
-  <ul class="certs" id="certs"></ul>
 </section>
 </main>
+<footer>Nandagopal J, Chennai. The opening build animation is a scripted simulation.</footer>
 
-<footer id="contact">
-  <h2>Ready to start a new season? Let's talk.</h2>
-  <p>Open to full stack roles and freelance projects.</p>
-  <div class="btns" style="justify-content:center">
-    <a class="btn w" href="mailto:nandagopal1663@gmail.com">Email me</a>
-    <a class="btn g" href="https://wa.me/918939320942" target="_blank" rel="noopener">WhatsApp</a>
-  </div>
-  <div class="links">
-    <a href="https://www.linkedin.com/in/nandagopal-j-360746282" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/Akash1663" target="_blank" rel="noopener">GitHub</a>
-    <a href="tel:+918939320942">+91 89393 20942</a>
-    <a href="mailto:nandagopal1663@gmail.com">nandagopal1663@gmail.com</a>
-  </div>
-</footer>
-
-<div id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
-  <div class="box">
-    <button class="x" aria-label="Close">&#10005;</button>
-    <div class="top2" id="m-top"><h2 id="m-title"></h2></div>
-    <div class="body"><p id="m-desc"></p><ul id="m-pts"></ul><div class="chips" id="m-tags"></div></div>
-  </div>
+<div id="ctl" role="group" aria-label="Opening animation controls" aria-describedby="simdesc">
+  <span>Simulated page build</span>
+  <button id="b-pause" type="button">Pause</button>
+  <button id="b-skip" type="button">Skip</button>
+  <button id="b-replay" type="button" hidden>Replay</button>
 </div>
 
 <script>
-/* =====================================================
-   EDIT YOUR CONTENT HERE
-   ===================================================== */
-const PITCH = {
-  recruiter: "Full stack developer with 1 year of hands-on experience in Angular, NestJS and PostgreSQL. Ready to ship from day one.",
-  client:    "I build reliable web apps, from clean REST APIs to friendly interfaces, and I turn your requirements into working software.",
-  collab:    "Let's build something together. I enjoy agile teams, honest code reviews and learning new tools fast."
+/* ---------- Configuration: edit visual settings here ---------- */
+const CONFIG = {
+  cursors: [{name:'Layout',color:'#e5322d'},{name:'Type',color:'#4da3ff'},{name:'Media',color:'#f2b632'}],
+  mobileCursors: 2,      // fewer cursors on narrow screens
+  stagger: .42,          // seconds between tasks (replay speed)
+  duration: .8,          // seconds per task (replay speed)
+  firstRunScale: .55     // first visit plays faster; Replay plays the full length
 };
 
-const PROJECTS = [
-  {t:"E-Commerce Web App", c:"linear-gradient(135deg,#8e0e00,#1f1c18)", tags:["Angular","NestJS","PostgreSQL","TypeORM"],
-   d:"A complete full stack e-commerce platform.", pts:["User authentication","Product management","Order processing"]},
-  {t:"Task Management System", c:"linear-gradient(135deg,#0f2027,#2c7a8c)", tags:["Angular","NestJS","PostgreSQL","Prisma"],
-   d:"A task tracking system built around CRUD operations.", pts:["Task assignment","Status tracking","User management"]},
-  {t:"Hospital Management System", c:"linear-gradient(135deg,#42275a,#734b6d)", tags:["Angular","NestJS","PostgreSQL","Prisma"],
-   d:"A system that manages patient records, appointments and hospital operations.", pts:["Patient records","Appointment booking","Better data handling and workflow efficiency"]},
-  {t:"Enterprise Apps at Contentrix", c:"linear-gradient(135deg,#141e30,#35577d)", tags:["Angular","NestJS","REST APIs","Agile"],
-   d:"Full stack work for enterprise applications as a Software Engineer Trainee.", pts:["Authentication, data validation and business logic layers","Debugging and performance tuning for faster load times","Feature design, development and testing in an agile team"]}
-];
+(() => {
+  const $ = id => document.getElementById(id);
+  const items = [...document.querySelectorAll('[data-build]')];
+  const bar = $('ctl'), bPause = $('b-pause'), bSkip = $('b-skip'), bReplay = $('b-replay');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !items.length) { bar.hidden = true; document.documentElement.classList.remove('building'); return; }
 
-const EXP = [
-  {t:"Software Engineer Trainee", co:"Contentrix", when:"April 2026 to present", pct:55, c:"linear-gradient(135deg,#7a0019,#1b1b1b)", tags:["Angular","NestJS","PostgreSQL"],
-   d:"Building and maintaining full stack web applications.", pts:["Designed and consumed RESTful APIs","Implemented authentication, validation and business logic","Collaborated in an agile team on design, development and testing","Debugged and optimised performance to improve load times and reliability"]},
-  {t:"Full Stack Developer Intern", co:"Marzelet Info Technology", when:"July to Dec 2024", pct:100, c:"linear-gradient(135deg,#134e5e,#1b1b1b)", tags:["JSP","Servlets","React.js","MySQL","Apache Tomcat"],
-   d:"Six month internship building Java web applications.", pts:["Built responsive, user friendly interfaces with HTML, CSS, JavaScript and React.js","Developed server side features with Java Servlets and JSP","Created and managed MySQL databases and wrote SQL queries","Tested, debugged and integrated front end and back end"]}
-];
+  const clamp = v => Math.min(1, Math.max(0, v));
+  const ease = v => 1 - Math.pow(1 - v, 3);
+  let ov, curs, sels, tasks, t, last, raf, paused, end, running = false;
 
-const SKILLS = [
-  ["Angular","#c3002f"],["NestJS","#e0234e"],["PostgreSQL","#336791"],["TypeScript","#3178c6"],["React.js","#0b7285"],
-  ["REST APIs","#6741d9"],["Java, JSP, Servlets","#b35c00"],["MySQL","#00758f"],["Git","#c2410c"],["HTML, CSS, JS","#7a4cc2"]
-];
+  function setReveal(el, kind, p) {          // one clock drives every reveal
+    if (kind === 'text') { el.style.opacity = 1; el.style.clipPath = `inset(0 ${(1 - p) * 100}% 0 0)`; }
+    else if (kind === 'img') { el.style.opacity = 1; el.style.clipPath = `inset(${(1 - p) * 100}% 0 0 0)`; }
+    else el.style.opacity = p;
+  }
+  function clear() { items.forEach(el => { el.style.opacity = ''; el.style.clipPath = ''; }); }
 
-const CERTS = [
-  ["Google Cybersecurity Certificate","Coursera"],["Fortinet Certified Fundamentals in Cybersecurity","Fortinet"],
-  ["Fortinet Certified Associate in Cybersecurity","Fortinet"],["AWS Academy Cloud Foundations","AWS Academy"],
-  ["Cisco Cybersecurity Essentials","Cisco Networking Academy"],["UiPath Automation Explorer Diploma","UiPath Academy"],
-  ["Mendix Rapid Developer Certification","Mendix"]
-];
+  function finish() {                        // restores normal, fully interactive page
+    cancelAnimationFrame(raf); running = false; clear();
+    if (ov) ov.remove(); ov = null;
+    document.documentElement.classList.remove('building');
+    bPause.hidden = bSkip.hidden = true; bReplay.hidden = false;
+  }
 
-/* =====================================================
-   SITE LOGIC (no need to edit below)
-   ===================================================== */
-const $ = s => document.querySelector(s);
-const esc = s => s.replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+  function start(scale) {
+    if (running) finish();
+    clear();
+    const n = innerWidth < 700 ? CONFIG.mobileCursors : CONFIG.cursors.length;
+    const sx = scrollX, sy = scrollY;
+    const rects = items.map(el => { const r = el.getBoundingClientRect(); return {x: r.left + sx, y: r.top + sy, w: r.width, h: r.height}; });
+    ov = document.createElement('div'); ov.id = 'ov'; ov.setAttribute('aria-hidden', 'true');
+    curs = []; sels = [];
+    for (let i = 0; i < n; i++) {
+      const c = CONFIG.cursors[i], s = document.createElement('div'), k = document.createElement('div');
+      s.className = 'sel'; s.style.borderColor = c.color;
+      k.className = 'cur';
+      k.innerHTML = `<svg viewBox="0 0 20 20"><path d="M2 2l6 15 2.4-6.2L17 8.4z" fill="${c.color}" stroke="#000" stroke-width="1"/></svg><i style="background:${c.color}">${c.name}</i>`;
+      ov.append(s, k); sels.push(s); curs.push(k);
+    }
+    document.body.append(ov);
+    tasks = items.map((el, i) => ({el, kind: el.dataset.build, r: rects[i], c: i % n, t0: i * CONFIG.stagger * scale, d: CONFIG.duration * scale}));
+    items.forEach((el, i) => setReveal(el, tasks[i].kind, 0));
+    end = Math.max(...tasks.map(k => k.t0 + k.d)) + .3 * scale;
+    t = 0; paused = false; running = true; last = performance.now();
+    bPause.hidden = bSkip.hidden = false; bReplay.hidden = true; bPause.textContent = 'Pause';
+    raf = requestAnimationFrame(tick);
+  }
 
-// Profile screen
-document.querySelectorAll('.prof').forEach(b => b.addEventListener('click', () => {
-  $('#pitch').textContent = PITCH[b.dataset.p];
-  $('#profiles').classList.add('hide');
-  document.body.style.overflow = '';
-}));
-$('#pitch').textContent = PITCH.recruiter;
-document.body.style.overflow = 'hidden';
-$('.prof').focus();
+  function tick(now) {
+    if (!paused) t += (now - last) / 1000;
+    last = now;
+    tasks.forEach(k => setReveal(k.el, k.kind, ease(clamp((clamp((t - k.t0) / k.d) - .2) / .8))));
+    curs.forEach((cur, ci) => {
+      const mine = tasks.filter(k => k.c === ci), idx = mine.findLastIndex(k => t >= k.t0);
+      if (idx < 0) { cur.style.display = sels[ci].style.display = 'none'; return; }
+      const k = mine[idx], p = clamp((t - k.t0) / k.d), q = ease(clamp((p - .2) / .8)), r = k.r;
+      const prev = mine[idx - 1], from = prev ? {x: prev.r.x + prev.r.w, y: prev.r.y + prev.r.h} : {x: r.x - 90, y: r.y - 90};
+      const m = ease(clamp(p / .3));
+      const x = p < .3 ? from.x + (r.x - from.x) * m : r.x + r.w * q;
+      const y = p < .3 ? from.y + (r.y - from.y) * m : r.y + r.h * q;
+      cur.style.display = 'block'; cur.style.transform = `translate(${x}px,${y}px)`;
+      const s = sels[ci].style;
+      if (p < 1) { s.display = 'block'; s.width = r.w + 'px'; s.height = r.h + 'px'; s.transform = `translate(${r.x}px,${r.y}px)`; }
+      else s.display = 'none';
+    });
+    if (t >= end) return finish();
+    raf = requestAnimationFrame(tick);
+  }
 
-// Nav turns solid on scroll
-addEventListener('scroll', () => $('#nav').classList.toggle('solid', scrollY > 40), {passive:true});
+  bPause.onclick = () => { paused = !paused; bPause.textContent = paused ? 'Resume' : 'Pause'; };
+  bSkip.onclick = finish;                                  // works at any moment, paused or not
+  bReplay.onclick = () => start(1);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && running) finish(); });
 
-// Cards
-function card(item, i, list){
-  const b = document.createElement('button');
-  b.className = 'card'; b.style.background = item.c;
-  b.innerHTML = `<h3>${esc(item.t)}</h3><small>${esc(item.co || item.tags.slice(0,3).join(' / '))}</small>` +
-    (item.when ? `<small>${esc(item.when)}</small><div class="bar" aria-hidden="true"><i style="width:${item.pct}%"></i></div>` : '') +
-    `<span class="more">View details</span>`;
-  b.addEventListener('click', () => openModal(item));
-  return b;
-}
-PROJECTS.forEach((p,i) => $('#r-proj').append(card(p)));
-EXP.forEach(p => $('#r-exp').append(card(p)));
-SKILLS.forEach(([name,col],i) => {
-  const d = document.createElement('div'); d.className = 'top';
-  d.innerHTML = `<span class="num" aria-hidden="true">${i+1}</span><div class="sk" style="background:linear-gradient(160deg,${col},#141414)">${esc(name)}</div>`;
-  $('#r-skill').append(d);
-});
-CERTS.forEach(([n,o]) => { const li = document.createElement('li'); li.innerHTML = `${esc(n)}<small>${esc(o)}</small>`; $('#certs').append(li); });
-
-// Arrow buttons
-document.querySelectorAll('.wrap').forEach(w => {
-  const t = w.querySelector('.track');
-  w.querySelector('.l').onclick = () => t.scrollBy({left:-t.clientWidth*.8, behavior:'smooth'});
-  w.querySelector('.r').onclick = () => t.scrollBy({left: t.clientWidth*.8, behavior:'smooth'});
-});
-
-// Modal
-let last;
-function openModal(it){
-  last = document.activeElement;
-  $('#m-top').style.background = it.c;
-  $('#m-title').textContent = it.t + (it.co ? ' at ' + it.co : '');
-  $('#m-desc').textContent = it.d + (it.when ? ' (' + it.when + ')' : '');
-  $('#m-pts').innerHTML = it.pts.map(x => `<li>${esc(x)}</li>`).join('');
-  $('#m-tags').innerHTML = it.tags.map(x => `<span>${esc(x)}</span>`).join('');
-  $('#modal').classList.add('open'); $('.x').focus();
-}
-function closeModal(){ $('#modal').classList.remove('open'); last && last.focus(); }
-$('.x').onclick = closeModal;
-$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
-addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  const img = document.querySelector('.portrait img');
+  const ready = Promise.all([document.fonts ? document.fonts.ready : 0, img && img.decode ? img.decode().catch(() => {}) : 0]);
+  Promise.race([ready, new Promise(r => setTimeout(r, 1800))]).then(() => start(CONFIG.firstRunScale));
+})();
 </script>
 </body>
 </html>
